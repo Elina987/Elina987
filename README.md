@@ -1,4 +1,6 @@
-## Hi there 👋
+## Moi! 👋
+
+Olen Elina Kekola. Opiskeln tieto- ja viestintätekniikkaa LAB:issa. 😊
 
 <!--
 **Elina987/Elina987** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
